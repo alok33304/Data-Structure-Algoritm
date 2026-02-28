@@ -1,4 +1,4 @@
-# Data-Structure-Algoritm
+# Data-Structure-Algorithms
 Overview
 This repository contains my practice work while learning Data Structures and Algorithms using C++. It focuses on understanding core concepts, improving problem-solving skills, and implementing efficient solutions.
 
